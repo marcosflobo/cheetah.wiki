@@ -1,9 +1,11 @@
 Welcome to the cheetah wiki!
 
-Table of Contents  
-[Introducction](#introducction)  
-[Architecture](#architecture)
-[Technology](#technology)
+**Table of Contents**
+<!--ts-->
+* [Introducction](#introducction)  
+* [Architecture](#architecture)
+* [Technology](#technology)
+<!--ts-->
 
 # Introducction
 Cheetah and [cheetah-api](https://github.com/marcosflobo/cheetah-api) make a web application to visualize and manage graphical representation of work using agile methodologies for agile teams
