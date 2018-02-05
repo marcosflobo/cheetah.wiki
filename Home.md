@@ -1,5 +1,10 @@
 Welcome to the cheetah wiki!
 
+Table of Contents  
+[Introducction](#introducction)  
+[Architecture](#architecture)
+[Technology](#technology)
+
 # Introducction
 Cheetah and [cheetah-api](https://github.com/marcosflobo/cheetah-api) make a web application to visualize and manage graphical representation of work using agile methodologies for agile teams
 
@@ -16,7 +21,7 @@ JavaScript. The idea would be create a pure JavaScript application, all in clien
 - Jasmine (unit testing) https://jasmine.github.io/
 
 ## cheetah-api
-cheetah-api () is the backend for this project
+cheetah-api (https://github.com/marcosflobo/cheetah-api) is the backend for this project
 ### Language
 Python 2.7
 ### Frameworks and libraries
