@@ -33,3 +33,6 @@ Python 2.7
 ## Database
 The database selection is up to the user. Our idea would be to have a high availability database system. Suggestions:
 - MariaDB
+
+## Datamodel
+![Datamodel proposed](https://github.com/marcosflobo/cheetah/blob/master/wiki/images/cheetah-datamodel.png)
