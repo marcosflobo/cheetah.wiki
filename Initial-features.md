@@ -5,7 +5,7 @@ These are the main features (MVP) that must to be for version 1.0
 - Sprint: CRUD
 - Releases: CRUD
 - Account management: User/members management
-- Jira synch???
+- Jira sync???
 
 # Views/menu level
 - Main dashboarad
