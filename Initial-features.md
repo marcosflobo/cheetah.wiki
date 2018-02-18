@@ -1,3 +1,4 @@
+These are the main features (MVP) that must to be for version 1.0
 # Logic level
 - Teams: CRUD (and CRUD for related data)
 - Login: Basic authentication
