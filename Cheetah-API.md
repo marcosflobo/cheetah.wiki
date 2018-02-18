@@ -6,6 +6,18 @@ You will find the structure of the endpoints and links for the current and futur
   * [Struncture](#structure)
     * [Examples](#examples)
   * [Definition](#definition)
+    * [Actions](#actions)
+    * [Countries](#countries)
+    * [Bank Holidays](#bankholidays)
+    * [Holidays](#holidays)
+    * [Login](#login)
+    * [Profiles](#profiles)
+    * [Projects](#projects)
+    * [Releases](#releases)
+    * [Sprints](#sprints)
+    * [Stories](#stories)
+    * [Teams](#teams)
+    * [Users](#users)
 <!--ts-->
 # V1
 This is Cheetah API V1 definition
