@@ -3,10 +3,13 @@ You will find the structure of the endpoints and links for the current and futur
 **Table of Contents**
 <!--ts-->
 * [V1](#v1)
+  * [Struncture](#structure)
+    * [Examples](#examples)
+  * [Definition](#definition)
 <!--ts-->
 # V1
 This is Cheetah API V1 definition
-## Definition
+## Structure
 `HTTP_METHOD /v1/<entity>/(action|parameter)*/(param/)*`
 ### Examples
 Get team list
@@ -20,3 +23,66 @@ Login
 
 Add user to team
 `GET /v1/team/adduser/team_id/user_id`
+
+# Definition
+## Actions
+### Request
+TODO
+### Response
+TODO
+## Countries
+### Request
+TODO
+### Response
+TODO
+## Bank Holidays
+### Request
+TODO
+### Response
+TODO
+## Holidays
+### Request
+TODO
+### Response
+TODO
+## Login
+### Request
+TODO
+### Response
+TODO
+## Profiles
+Here we are talking about user roles
+### Request
+TODO
+### Response
+TODO
+## Projects
+### Request
+TODO
+### Response
+TODO
+## Releases
+### Request
+TODO
+### Response
+TODO
+## Sprints
+### Request
+TODO
+### Response
+TODO
+## Stories
+### Request
+TODO
+### Response
+TODO
+## Teams
+### Request
+TODO
+### Response
+TODO
+## Users
+### Request
+TODO
+### Response
+TODO
