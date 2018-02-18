@@ -6,7 +6,7 @@ Welcome to the cheetah wiki!
 * [Architecture](#architecture)
 * [Technology](#technology)
 * [Datamodel](#datamodel)
-* [cheetah-api defintion](#cheetah-apidefinition)
+* [cheetah-api defintion](#cheetah-api-definition)
 <!--ts-->
 
 # Introducction
